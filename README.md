@@ -1,3 +1,8 @@
+#IMPORTANT
+You probably need to install jupyterlab in order to run the code on your localhost.
+https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html
+Please refer to this for installation. Packages needed are stated in the run.ipynb file
+
 # DOGGODEX AI
 
 Repo containing all files related to our FYP project's AI model
