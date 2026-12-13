@@ -15,7 +15,15 @@ Further testing will be done to find the ideal combination of detector and class
 ## DATASETS
 
 The datasets used were the Stanford dog database which contains 120 different dog breeds as well as some kaggle disease dataset which contains 3 different diseases(Hypersensitivity allergic dermatitis, Bacterial dermatitis, Fungal Infection) + Healthy dog images.
-However for the purpose of our initial demo on 18/12, the V1 dataset contains only 6 breeds. The disease datasets will be further expanded in time to come, but for now these will suffice for our demo
+However for the purpose of our initial demo on 18/12, the V1 dataset contains only 7 breeds. The disease datasets will be further expanded in time to come, but for now these will suffice for our demo
+The 6 breeds are:
+1. Chihuahua
+2. Japanese_spaniel
+3. Maltese
+4. Pekinese
+5. Shih-Tzu
+6. Blenheim_spaniel
+7. Papillon
 
 ## Technologies Used
 
